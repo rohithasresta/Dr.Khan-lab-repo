@@ -1,0 +1,17 @@
+device: cpu
+41 train images, 12 held-out images
+epoch   5 loss 3.3892  held-out P 0.07 R 0.79 F1 0.14
+epoch  10 loss 1.4607  held-out P 0.67 R 0.94 F1 0.78
+epoch  15 loss 0.2177  held-out P 0.83 R 0.93 F1 0.88
+epoch  20 loss 0.1062  held-out P 0.57 R 0.96 F1 0.72
+epoch  25 loss 0.0862  held-out P 0.75 R 0.96 F1 0.84
+epoch  30 loss 0.0763  held-out P 0.74 R 0.96 F1 0.84
+epoch  35 loss 0.0692  held-out P 0.82 R 0.95 F1 0.88
+epoch  40 loss 0.0599  held-out P 0.70 R 0.95 F1 0.81
+epoch  45 loss 0.0560  held-out P 0.80 R 0.95 F1 0.87
+epoch  50 loss 0.0496  held-out P 0.78 R 0.95 F1 0.86
+epoch  55 loss 0.0541  held-out P 0.75 R 0.95 F1 0.84
+epoch  60 loss 0.0489  held-out P 0.76 R 0.95 F1 0.84
+
+BEST held-out: precision 0.82 recall 0.95 F1 0.88; per-image count correlation r=0.98
+Note: 'labels' are the script's detections plus any edits you made, not ground truth.

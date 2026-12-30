@@ -1,0 +1,13 @@
+code,image,hand,script,unet
+count_01,flash4_3,23,22,22
+count_04,conv1_1,51,40,51
+count_06,conv1_7,23,23,27
+count_08,flash1_1,3,3,2
+count_10,control1_1,6,7,8
+count_14,flash1_4,36,35,37
+count_15,control4_2,3,6,10
+count_16,flash4_8,44,42,43
+count_17,conv4_6,14,13,14
+count_19,conv4_11,47,42,53
+count_21,flash1_9,23,18,21
+count_23,conv1_2,18,9,15

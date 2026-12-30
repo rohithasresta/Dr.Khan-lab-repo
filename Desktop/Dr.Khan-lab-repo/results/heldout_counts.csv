@@ -1,0 +1,13 @@
+image,label_count,model_count
+control1_1,7,8
+control4_2,6,10
+conv1_1,40,51
+conv1_2,9,15
+conv1_7,23,27
+conv4_11,42,53
+conv4_6,13,14
+flash1_1,3,2
+flash1_4,35,37
+flash1_9,18,21
+flash4_3,22,22
+flash4_8,42,43
