@@ -9,7 +9,7 @@ Foci are then read off as peaks of the heatmap that fall inside nuclei.
     python train.py                                         # ~10-20 min on an M-series Mac
     python infer.py "<path>/96h flash vs conv" results      # counts + green-circle overlays
 
-## Honest status
+## status
 - The training labels are the classical script's detections (weak labels), not hand labels. The model learns to
   imitate the script; it is more consistent and can learn context, but it is not more "correct" until labels are corrected.
 - To fix labels: look at results/*_overlay.png, then add edits/<image>.csv with lines `add,y,x` or `remove,y,x`
